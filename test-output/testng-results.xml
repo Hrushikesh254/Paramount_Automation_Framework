@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-06T16:45:33 IST" name="Suite" finished-at="2026-07-06T16:46:18 IST" duration-ms="45113">
+    <groups>
+    </groups>
+    <test started-at="2026-07-06T16:45:33 IST" name="Test" finished-at="2026-07-06T16:46:18 IST" duration-ms="45113">
+      <class name="com.paramount.tests.Register">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.paramount.tests.Register@31190526]" started-at="2026-07-06T16:45:33 IST" name="setup" finished-at="2026-07-06T16:45:37 IST" duration-ms="4158" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyRegisteringAccountWithMandatoryFields()[pri:1, instance:com.paramount.tests.Register@31190526]" started-at="2026-07-06T16:45:37 IST" name="verifyRegisteringAccountWithMandatoryFields" finished-at="2026-07-06T16:45:40 IST" duration-ms="2528" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRegisteringAccountWithMandatoryFields -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.paramount.tests.Register@31190526]" started-at="2026-07-06T16:45:40 IST" name="tearDown" finished-at="2026-07-06T16:45:40 IST" duration-ms="348" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.paramount.tests.Register@31190526]" started-at="2026-07-06T16:45:40 IST" name="setup" finished-at="2026-07-06T16:45:43 IST" duration-ms="2638" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyRegisteringAccountWithAllFields()[pri:2, instance:com.paramount.tests.Register@31190526]" started-at="2026-07-06T16:45:43 IST" name="verifyRegisteringAccountWithAllFields" finished-at="2026-07-06T16:45:45 IST" duration-ms="2040" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRegisteringAccountWithAllFields -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.paramount.tests.Register@31190526]" started-at="2026-07-06T16:45:45 IST" name="tearDown" finished-at="2026-07-06T16:45:45 IST" duration-ms="302" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.paramount.tests.Register@31190526]" started-at="2026-07-06T16:45:45 IST" name="setup" finished-at="2026-07-06T16:45:47 IST" duration-ms="2383" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyRegisteringAccountWithDuplicateEmail()[pri:3, instance:com.paramount.tests.Register@31190526]" started-at="2026-07-06T16:45:47 IST" name="verifyRegisteringAccountWithDuplicateEmail" finished-at="2026-07-06T16:45:49 IST" duration-ms="1510" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRegisteringAccountWithDuplicateEmail -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.paramount.tests.Register@31190526]" started-at="2026-07-06T16:45:49 IST" name="tearDown" finished-at="2026-07-06T16:45:49 IST" duration-ms="314" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.paramount.tests.Register@31190526]" started-at="2026-07-06T16:45:49 IST" name="setup" finished-at="2026-07-06T16:45:52 IST" duration-ms="2358" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyRegisterWithoutMandatoryFields()[pri:4, instance:com.paramount.tests.Register@31190526]" started-at="2026-07-06T16:45:52 IST" name="verifyRegisterWithoutMandatoryFields" finished-at="2026-07-06T16:45:53 IST" duration-ms="1108" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRegisterWithoutMandatoryFields -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.paramount.tests.Register@31190526]" started-at="2026-07-06T16:45:53 IST" name="tearDown" finished-at="2026-07-06T16:45:53 IST" duration-ms="344" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.paramount.tests.Register@31190526]" started-at="2026-07-06T16:45:53 IST" name="setup" finished-at="2026-07-06T16:45:55 IST" duration-ms="2141" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyRegisterWithPasswordMismatch()[pri:5, instance:com.paramount.tests.Register@31190526]" started-at="2026-07-06T16:45:55 IST" name="verifyRegisterWithPasswordMismatch" finished-at="2026-07-06T16:45:57 IST" duration-ms="1863" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRegisterWithPasswordMismatch -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.paramount.tests.Register@31190526]" started-at="2026-07-06T16:45:57 IST" name="tearDown" finished-at="2026-07-06T16:45:57 IST" duration-ms="336" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.paramount.tests.Register -->
+      <class name="com.paramount.tests.Login">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.paramount.tests.Login@d35dea7]" started-at="2026-07-06T16:45:57 IST" name="setup" finished-at="2026-07-06T16:46:00 IST" duration-ms="2541" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLoginWithValidCredentials()[pri:1, instance:com.paramount.tests.Login@d35dea7]" started-at="2026-07-06T16:46:00 IST" name="verifyLoginWithValidCredentials" finished-at="2026-07-06T16:46:02 IST" duration-ms="1598" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithValidCredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.paramount.tests.Login@d35dea7]" started-at="2026-07-06T16:46:02 IST" name="tearDown" finished-at="2026-07-06T16:46:02 IST" duration-ms="319" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.paramount.tests.Login@d35dea7]" started-at="2026-07-06T16:46:02 IST" name="setup" finished-at="2026-07-06T16:46:04 IST" duration-ms="2355" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLoginWithValidUsernameInvalidPassword()[pri:2, instance:com.paramount.tests.Login@d35dea7]" started-at="2026-07-06T16:46:04 IST" name="verifyLoginWithValidUsernameInvalidPassword" finished-at="2026-07-06T16:46:06 IST" duration-ms="1237" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithValidUsernameInvalidPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.paramount.tests.Login@d35dea7]" started-at="2026-07-06T16:46:06 IST" name="tearDown" finished-at="2026-07-06T16:46:06 IST" duration-ms="313" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.paramount.tests.Login@d35dea7]" started-at="2026-07-06T16:46:06 IST" name="setup" finished-at="2026-07-06T16:46:08 IST" duration-ms="2490" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLoginWithInvalidUsernameValidPassword()[pri:3, instance:com.paramount.tests.Login@d35dea7]" started-at="2026-07-06T16:46:08 IST" name="verifyLoginWithInvalidUsernameValidPassword" finished-at="2026-07-06T16:46:10 IST" duration-ms="1209" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithInvalidUsernameValidPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.paramount.tests.Login@d35dea7]" started-at="2026-07-06T16:46:10 IST" name="tearDown" finished-at="2026-07-06T16:46:10 IST" duration-ms="333" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.paramount.tests.Login@d35dea7]" started-at="2026-07-06T16:46:10 IST" name="setup" finished-at="2026-07-06T16:46:12 IST" duration-ms="2476" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLoginWithInvalidCredentials()[pri:4, instance:com.paramount.tests.Login@d35dea7]" started-at="2026-07-06T16:46:12 IST" name="verifyLoginWithInvalidCredentials" finished-at="2026-07-06T16:46:13 IST" duration-ms="993" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithInvalidCredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.paramount.tests.Login@d35dea7]" started-at="2026-07-06T16:46:13 IST" name="tearDown" finished-at="2026-07-06T16:46:14 IST" duration-ms="291" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.paramount.tests.Login@d35dea7]" started-at="2026-07-06T16:46:14 IST" name="setup" finished-at="2026-07-06T16:46:16 IST" duration-ms="2373" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLoginWithEmptyCredentials()[pri:5, instance:com.paramount.tests.Login@d35dea7]" started-at="2026-07-06T16:46:16 IST" name="verifyLoginWithEmptyCredentials" finished-at="2026-07-06T16:46:17 IST" duration-ms="1349" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithEmptyCredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.paramount.tests.Login@d35dea7]" started-at="2026-07-06T16:46:17 IST" name="tearDown" finished-at="2026-07-06T16:46:18 IST" duration-ms="297" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.paramount.tests.Login -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
